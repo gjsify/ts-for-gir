@@ -1,6 +1,6 @@
 # Type-Safe Dependency Injection with Wise DI
 
-This example demonstrates modern, type-safe dependency injection using [Wise DI](github.com/exuanbo/di-wise) with Type Tokens and interface-based architecture.
+This example demonstrates modern, type-safe dependency injection using [Wise DI](https://github.com/exuanbo/di-wise) with Type Tokens and interface-based architecture.
 
 ## Features
 
